@@ -48,6 +48,13 @@ Hello, I'm Ashish Singh. I build backend systems, distributed services, and soft
 
 
 
+## Meld by AshishBytes
+
+I build local-first software for moving files and editing video. Both tools work independently.
+
+- [MeldHop](https://github.com/AshishBytes/MeldHop) connects Android and Windows over Wi-Fi or a phone hotspot. I built it to stop sending files to myself.
+- [MeldCut](https://github.com/AshishBytes/MeldCut) turns footage into captioned short videos through a Python CLI and a local browser editor.
+
 ## 🛠️ Skills
 
 ### 💻 Programming Languages
