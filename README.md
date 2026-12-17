@@ -54,8 +54,12 @@ Hello, I'm Ashish Singh. I build backend systems, distributed services, and soft
 
 I build local-first software for moving files and editing video. Both tools work independently.
 
-- [MeldHop](https://github.com/AshishBytes/MeldHop) connects Android and Windows over Wi-Fi or a phone hotspot. I built it to stop sending files to myself.
-- [MeldCut](https://github.com/AshishBytes/MeldCut) turns footage into captioned short videos through a Python CLI and a local browser editor.
+<!-- meld:start -->
+
+- [MeldHop](https://github.com/AshishBytes/MeldHop) — Send files, links and clipboard text between your phone and PC over local Wi-Fi or a hotspot. [Preview v0.3.0-beta · 2026-12-16](https://github.com/AshishBytes/MeldHop/releases/tag/v0.3.0-beta)
+- [MeldCut](https://github.com/AshishBytes/MeldCut) — Turn recordings into short videos. Trim clips, revise captions and render from a local editor or the command line. [Setup guide](https://github.com/AshishBytes/MeldCut#readme)
+
+<!-- meld:end -->
 
 ## 🛠️ Skills
 
