@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 761 131" width="761" height="131" role="img" aria-label="GitHub contribution grid">
-  <rect x="0.5" y="0.5" width="760" height="130" rx="10" fill="#FFFFFF" stroke="#E2E6F0"/>
+  <rect x="0.5" y="0.5" width="760" height="130" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
   <rect x="18" y="18" width="11" height="11" rx="2.5" fill="#EBEDF0"/>
   <rect x="18" y="32" width="11" height="11" rx="2.5" fill="#EBEDF0"/>
   <rect x="18" y="46" width="11" height="11" rx="2.5" fill="#EBEDF0"/>
@@ -363,4 +363,7 @@
   <rect x="732" y="60" width="11" height="11" rx="2.5" fill="#40C463"/>
   <rect x="732" y="74" width="11" height="11" rx="2.5" fill="#216E39"/>
   <rect x="732" y="88" width="11" height="11" rx="2.5" fill="#216E39"/>
+  <circle cy="65" r="4.5" fill="#204ED6">
+    <animate attributeName="cx" values="23;737;23" dur="12s" repeatCount="indefinite"/>
+  </circle>
 </svg>
