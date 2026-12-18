@@ -1,14 +1,100 @@
-# Ashish Singh
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-dark.svg" alt="Ashish Singh (@AshishBytes) — Software Engineer | Backend Systems, Automation, Local-first Applications" width="100%" />
+  </picture>
 
-**Software engineer · Backend systems and local-first tools · India**
+  <br /><br />
 
-[Portfolio](https://ashishbytes.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ashishbytes/) · [Email](mailto:official.ashishbytes@gmail.com) · [X](https://x.com/ashishbytes) · [All links](https://ashishlinks.vercel.app)
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&lines=Building+local-first+systems+and+developer+tools;Rust+%E2%80%A2+Kotlin+%E2%80%A2+Python+%E2%80%A2+TypeScript;Backend+architecture+%26+automated+pipelines" alt="Typing animation: Building local-first systems and developer tools" />
+  </a>
 
-I got tired of messaging myself just to move a screenshot from my phone to my laptop. That’s how I started building **MeldHop**. Now I can pair the two devices once and share files over a hotspot with mobile data turned off.
+  <br />
 
-## What I’m building
+  <img src="https://komarev.com/ghpvc/?username=AshishBytes&color=204ED6&style=for-the-badge&label=PROFILE+VIEWS" alt="GitHub Profile Views Counter" />
+  <img src="https://img.shields.io/badge/UTC%2B5%3A30-India-0B1120?style=for-the-badge&logo=googlemaps&logoColor=22D3EE" alt="Location: India (UTC+5:30)" />
 
-[**Meld**](https://ashishbytes.github.io/Meld/) brings together two independent tools. I use Rust and Kotlin for device connectivity, and Python and TypeScript for video production.
+  <br /><br />
+
+  <a href="https://ashishbytes.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-204ED6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
+  </a>
+  <a href="https://ashishlinks.vercel.app">
+    <img src="https://img.shields.io/badge/Links-713AC5?style=for-the-badge&logo=linktree&logoColor=white" alt="All Links" />
+  </a>
+  <a href="https://www.linkedin.com/in/ashishbytes/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+  </a>
+  <a href="https://x.com/ashishbytes">
+    <img src="https://img.shields.io/badge/X-0B1120?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter) Profile" />
+  </a>
+  <a href="mailto:official.ashishbytes@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ashish Singh" />
+  </a>
+</div>
+
+---
+
+## About Me
+
+```rust
+pub struct Engineer {
+    pub name: &'static str,
+    pub handle: &'static str,
+    pub location: &'static str,
+    pub focus: [&'static str; 3],
+    pub stack: [&'static str; 4],
+}
+
+pub const ASHISH: Engineer = Engineer {
+    name: "Ashish Singh",
+    handle: "@AshishBytes",
+    location: "India",
+    focus: ["Backend Systems", "Automation", "Local-first Applications"],
+    stack: ["Rust", "Kotlin", "Python", "TypeScript"],
+};
+```
+
+I'm a software engineer focused on backend systems, automation pipelines, and local-first tools. Recently, I've been building the [**Meld**](https://ashishbytes.github.io/Meld/) product family — cross-device file and clipboard sharing in Rust and Kotlin ([MeldHop](https://github.com/AshishBytes/MeldHop)), and reproducible short-form video tooling in Python and TypeScript ([MeldCut](https://github.com/AshishBytes/MeldCut)). I studied Computer Science & Engineering (B.Tech., 2022–2026) at Amity University Madhya Pradesh.
+
+---
+
+## Highlights
+
+<div align="center">
+  <a href="https://github.com/AshishBytes/Gasless-Forwarder">
+    <img src="https://img.shields.io/badge/HackIITK_2025-Top_54_Finalist_%26_Runner--Up-713AC5?style=for-the-badge" alt="HackIITK 2025 Grand Finale Top 54 and Blockchain Track Runner-Up" />
+  </a>
+  <img src="https://img.shields.io/badge/Google_Kick_Start-Round_B_Rank_432_(Top_0.8%25)-204ED6?style=for-the-badge&logo=google&logoColor=white" alt="Google Kick Start Round B Global Rank 432" />
+  <img src="https://img.shields.io/badge/Microsoft_AZ--900-Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Certified Azure Fundamentals AZ-900" />
+  <img src="https://img.shields.io/badge/Google_Cloud-Cloud_Digital_Leader-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Digital Leader" />
+  <img src="https://img.shields.io/badge/Blue_Prism-Foundation_Developer-0B1120?style=for-the-badge" alt="Blue Prism Foundation Developer" />
+  <a href="https://doi.org/10.46338/ijetae0224_04">
+    <img src="https://img.shields.io/badge/Publication-IJETAE_2024-0891B2?style=for-the-badge" alt="IJETAE 2024 Publication" />
+  </a>
+  <a href="https://link.springer.com/chapter/10.1007/978-3-031-58953-9_6">
+    <img src="https://img.shields.io/badge/Publication-Springer_CCIS_2024-0891B2?style=for-the-badge&logo=springer&logoColor=white" alt="Springer CCIS Vol. 2050 Publication" />
+  </a>
+  <a href="https://github.com/AshishBytes/Reef-Bot">
+    <img src="https://img.shields.io/badge/Reef_Bot_(2021--2023)-585K%2B_Historical_Users_%C2%B7_850%2B_Servers-1E293B?style=for-the-badge&logo=discord&logoColor=white" alt="Reef Bot historical reach: 585K+ users across 850+ servers (2021-2023)" />
+  </a>
+</div>
+
+---
+
+## Meld Ecosystem (Flagship)
+
+<div align="left">
+  <a href="https://ashishbytes.github.io/Meld/">
+    <img src="https://raw.githubusercontent.com/AshishBytes/Meld/main/brand/mark.svg" alt="Meld brand mark" width="40" height="40" align="left" />
+  </a>
+  <strong><a href="https://ashishbytes.github.io/Meld/">Meld by AshishBytes</a></strong> — Independent, local-first software that works without cloud accounts.<br />
+  <a href="https://ashishbytes.github.io/Meld/">Website</a> · <a href="https://github.com/AshishBytes/Meld">Hub Repo</a> · <a href="https://github.com/AshishBytes/Meld/blob/main/docs/guide.md">Developer Guide</a> · <a href="https://github.com/AshishBytes/Meld/blob/main/docs/history.md">Roadmap</a>
+</div>
+
+<br />
 
 <!-- meld:start -->
 
@@ -17,13 +103,184 @@ I got tired of messaging myself just to move a screenshot from my phone to my la
 
 <!-- meld:end -->
 
-## Inside the projects
+### Ecosystem Breakdown
 
-- **[How a file gets delivered](https://github.com/AshishBytes/MeldHop/blob/main/docs/protocol.md)** — The receiver checks the file and saves it before sending a receipt. That receipt is what lets the sender show **Delivered**.
-- **[How a video stays reproducible](https://github.com/AshishBytes/MeldCut/blob/master/docs/WORKFLOW.md)** — A project manifest ties the approved script to narration, clips and captions. Checksums help catch edits that make earlier approvals stale.
+- <img src="https://raw.githubusercontent.com/AshishBytes/MeldHop/main/assets/meldhop-256.png" alt="MeldHop logo" width="22" height="22" align="absmiddle" /> **[MeldHop](https://github.com/AshishBytes/MeldHop)** — `Rust` · `Kotlin` · `QUIC` · `rustls` · `SQLite` · `JNI`
+  - **Availability:** Stable **[v0.3.0](https://github.com/AshishBytes/MeldHop/releases/tag/v0.3.0)** ([Downloads](https://ashishbytes.github.io/MeldHop/#downloads)) for **Windows** (x64 & ARM64) and **Android** (ARM64, Android 7.0+).
+  - **Architecture:** [Delivery & mTLS protocol](https://github.com/AshishBytes/MeldHop/blob/main/docs/protocol.md) — hash-verified transfers with storage receipts over local Wi-Fi or hotspot.
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AshishBytes/MeldCut/master/web/public/branding/symbol-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AshishBytes/MeldCut/master/web/public/branding/symbol-light.svg" /><img src="https://raw.githubusercontent.com/AshishBytes/MeldCut/master/web/public/branding/readme-logo.png" alt="MeldCut logo" width="22" height="22" align="absmiddle" /></picture> **[MeldCut](https://github.com/AshishBytes/MeldCut)** — `Python 3.11+` · `FastAPI` · `React` · `TypeScript` · `Remotion` · `FFmpeg`
+  - **Availability:** Source setup on **Windows** (`v0.1.0`, local CLI & React/FastAPI studio; no GitHub binary release yet).
+  - **Architecture:** [Reproducible workflow](https://github.com/AshishBytes/MeldCut/blob/master/docs/WORKFLOW.md) — JSON-schema-validated project manifests tying scripts, narration, clips, and captions together with checksums.
 
-## Earlier work
+---
 
-I co-led development of [Reef](https://github.com/AshishBytes/Reef-Bot), a Discord bot built with Node.js, Discord.js and MongoDB. I worked on moderation, event handlers and the data layer. I also led a team to the HackIITK Blockchain Hackathon finals in 2025.
+## Featured Projects
 
-[More projects and experience](https://ashishbytes.vercel.app) · [Explore the Meld repositories](https://github.com/AshishBytes/Meld)
+- **[MeldHop](https://github.com/AshishBytes/MeldHop)** — Local-first Android and Windows file, link, and clipboard relay over Wi-Fi or hotspot.
+  - **Stack:** `Rust` · `Kotlin` · `QUIC` · `rustls` · `SQLite` · `JNI` · **Site:** [ashishbytes.github.io/MeldHop](https://ashishbytes.github.io/MeldHop/)
+  - **Challenge:** Bridging a Kotlin Android client and Windows desktop app through a shared Rust core with mutual TLS and hash-verified delivery receipts without internet access.
+- **[MeldCut](https://github.com/AshishBytes/MeldCut)** — CLI and local web studio for intelligent clipping, captioning, and short-form video rendering.
+  - **Stack:** `Python` · `FastAPI` · `React` · `TypeScript` · `Remotion` · `FFmpeg`
+  - **Challenge:** Keeping narration, timeline cuts, and captions synchronized via checksum-tracked manifests across both CLI and browser workflows.
+- **[Portfolio](https://github.com/AshishBytes/portfolio)** — Personal engineering portfolio and links hub monorepo with prerendered routes and case studies.
+  - **Stack:** `TypeScript` · `React` · `Next.js` · `Vite` · `Tailwind CSS` · **Live:** [ashishbytes.vercel.app](https://ashishbytes.vercel.app)
+  - **Challenge:** Sharing typed identity and project schemas across two apps while maintaining static prerendering and E2E verification.
+- **[Reef Bot](https://github.com/AshishBytes/Reef-Bot)** — Discord bot for community moderation, giveaways, games, and member leveling (2021–2023; historical reach of 585K+ users across 850+ servers per portfolio records).
+  - **Stack:** `JavaScript` · `Node.js` · `Discord.js` · `MongoDB`
+  - **Challenge:** Structuring modular message/slash-command handlers and cached MongoDB lookups under Discord rate-limit and verification constraints.
+- **[TripLedger](https://github.com/AshishBytes/trip-expense-tracker)** — Full-stack group trip expense tracker with flexible splits and balance settlement.
+  - **Stack:** `TypeScript` · `React` · `Vite` · `Tailwind CSS` · `Appwrite` · `TanStack Query`
+  - **Challenge:** Computing net group balances and minimizing settlement transactions while keeping activity feeds cached and synchronized.
+- **[DocQA Tutor](https://github.com/AshishBytes/AI_Tutor)** — Offline academic tutor and PDF document QA system trained from scratch on consumer GPU hardware (RTX 3050).
+  - **Stack:** `Python` · `PyTorch` · `HuggingFace Transformers` · `T5 / GPT-2` · `Streamlit`
+  - **Challenge:** Normalizing four QA/summarization datasets and training with FP16 mixed precision and gradient checkpointing within 4–6 GB VRAM.
+- **[Gasless Forwarder (HackIITK)](https://github.com/AshishBytes/Gasless-Forwarder)** — EIP-712 meta-transaction forwarder and off-chain relayer built for the HackIITK 2025 Web3 Security track.
+  - **Stack:** `Solidity` · `Hardhat` · `Ethers.js` · `OpenZeppelin` · `Node.js`
+  - **Challenge:** Preventing replay and reentrancy attacks in gas-free ERC-20/ERC-721 transfers using incrementing nonces and signature verification.
+- **[TravelQuest](https://github.com/AshishBytes/TravelQuest)** — Multi-page travel planner combining destination guides, trip planning, and itinerary views.
+  - **Stack:** `HTML5` · `CSS3` · `JavaScript` · `Node.js` · `Express` · **Live:** [ashishbytes.github.io/TravelQuest](https://ashishbytes.github.io/TravelQuest/)
+  - **Challenge:** Coordinating multi-page client flows and itinerary state across static and backend-driven views.
+- **[Student Result Management System](https://github.com/AshishBytes/StudentResultManagementSystem)** — Web application for managing and publishing academic student results with admin and student portals.
+  - **Stack:** `Java` · `JSP` · `MySQL` · `Apache Tomcat` · `HTML/CSS`
+  - **Challenge:** Separating authenticated administrative result entry from read-only student lookups over JDBC/MySQL.
+
+---
+
+## Tech Stack
+
+### Languages
+<p align="left">
+  <img src="https://img.shields.io/badge/Rust-0B1120?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Kotlin-713AC5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Python-204ED6?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Solidity-0B1120?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
+</p>
+
+### Backend & APIs
+<p align="left">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-1E293B?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
+  <img src="https://img.shields.io/badge/Hardhat-1E293B?style=for-the-badge&logo=ethereum&logoColor=F7DF1E" alt="Hardhat" />
+</p>
+
+### Frontend
+<p align="left">
+  <img src="https://img.shields.io/badge/React-0B1120?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0B1120?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vite-713AC5?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
+
+### Desktop & Mobile
+<p align="left">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=0B1120" alt="Android" />
+  <img src="https://img.shields.io/badge/Windows-204ED6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Remotion-0B84F3?style=for-the-badge&logo=remotion&logoColor=white" alt="Remotion" />
+</p>
+
+### Databases
+<p align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Appwrite-FD366E?style=for-the-badge&logo=appwrite&logoColor=white" alt="Appwrite" />
+</p>
+
+### Cloud & DevOps
+<p align="left">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+### AI, Media & Automation
+<p align="left">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/HuggingFace-1E293B?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+</p>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
+    <img src="assets/stats-dark.svg" alt="AshishBytes GitHub Overview, Streak, and Top Languages" width="100%" />
+  </picture>
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/activity-graph-light.svg" />
+    <img src="assets/activity-graph-dark.svg" alt="AshishBytes 31-day GitHub Contribution Activity Graph" width="100%" />
+  </picture>
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
+    <img src="assets/snake-dark.svg" alt="AshishBytes GitHub Contribution Snake" width="100%" />
+  </picture>
+</div>
+
+---
+
+## Contact
+
+<div align="center">
+  <a href="https://ashishbytes.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-204ED6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://ashishlinks.vercel.app">
+    <img src="https://img.shields.io/badge/Links-713AC5?style=for-the-badge&logo=linktree&logoColor=white" alt="All Links" />
+  </a>
+  <a href="https://github.com/AshishBytes">
+    <img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/ashishbytes/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/ashishbytes">
+    <img src="https://img.shields.io/badge/X-0B1120?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="mailto:official.ashishbytes@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://ashishbytes.vercel.app">ashishbytes.vercel.app</a> ·
+  <a href="https://ashishlinks.vercel.app">ashishlinks.vercel.app</a> ·
+  <a href="mailto:official.ashishbytes@gmail.com">official.ashishbytes@gmail.com</a>
+</p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+    <img src="assets/footer-dark.svg" alt="Animated wave footer" width="100%" />
+  </picture>
+  <br />
+  <i>"Code is like humor. When you have to explain it, it's bad." – Cory House</i>
+</div>
