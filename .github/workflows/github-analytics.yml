@@ -35,8 +35,8 @@ jobs:
         with:
           github_user_name: AshishBytes
           outputs: |
-            assets/snake-light.svg
-            assets/snake-dark.svg?palette=github-dark
+            assets/snake-light.svg?color_snake=#904D00&color_dots=#F4F2FD,#FFDAD6,#F87171,#DC2626,#B70011
+            assets/snake-dark.svg?color_snake=#FFB77D&color_dots=#1E1F27,#5C1919,#991B1B,#DC2626,#FFB4AB
 
       - name: Commit updated analytics SVGs
         run: |
