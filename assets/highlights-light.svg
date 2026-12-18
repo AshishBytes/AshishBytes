@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 264" width="840" height="264" role="img" aria-label="Verified Engineering Highlights">
+  <rect x="0.5" y="0.5" width="839" height="263" rx="12" fill="#FBF8FF" stroke="#E6BDB8"/>
+  <defs>
+    <linearGradient id="hc-light-0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF1EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="16" width="394" height="52" rx="10" fill="url(#hc-light-0)" stroke="#DC2626" stroke-opacity="0.35"/>
+  <rect x="18" y="26" width="3.5" height="32" rx="1.75" fill="#DC2626"/>
+  <text x="34" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1A1B23">HackIITK Blockchain</text>
+  <text x="398" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#B70011">2025</text>
+  <text x="34" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#595962">Grand Finale Top 54 · Track Runner-Up</text>
+  <defs>
+    <linearGradient id="hc-light-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF7ED"/>
+    </linearGradient>
+  </defs>
+  <rect x="428" y="16" width="394" height="52" rx="10" fill="url(#hc-light-1)" stroke="#D97707" stroke-opacity="0.35"/>
+  <rect x="428" y="26" width="3.5" height="32" rx="1.75" fill="#D97707"/>
+  <text x="444" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1A1B23">Google Kick Start</text>
+  <text x="808" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#904D00">2024</text>
+  <text x="444" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#595962">Round B · Global Rank 432 (Top 0.8%)</text>
+  <defs>
+    <linearGradient id="hc-light-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF1EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="80" width="394" height="52" rx="10" fill="url(#hc-light-2)" stroke="#DC2626" stroke-opacity="0.35"/>
+  <rect x="18" y="90" width="3.5" height="32" rx="1.75" fill="#DC2626"/>
+  <text x="34" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1A1B23">Microsoft AZ-900</text>
+  <text x="398" y="102" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#B70011">2025</text>
+  <text x="34" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#595962">Azure Fundamentals Certified</text>
+  <defs>
+    <linearGradient id="hc-light-3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF7ED"/>
+    </linearGradient>
+  </defs>
+  <rect x="428" y="80" width="394" height="52" rx="10" fill="url(#hc-light-3)" stroke="#D97707" stroke-opacity="0.35"/>
+  <rect x="428" y="90" width="3.5" height="32" rx="1.75" fill="#D97707"/>
+  <text x="444" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1A1B23">Google Cloud</text>
+  <text x="808" y="102" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#904D00">2025</text>
+  <text x="444" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#595962">Cloud Digital Leader Certified</text>
+  <defs>
+    <linearGradient id="hc-light-4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF1EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="144" width="394" height="52" rx="10" fill="url(#hc-light-4)" stroke="#DC2626" stroke-opacity="0.35"/>
+  <rect x="18" y="154" width="3.5" height="32" rx="1.75" fill="#DC2626"/>
+  <text x="34" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1A1B23">Blue Prism</text>
+  <text x="398" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#B70011">2023</text>
+  <text x="34" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#595962">Foundation Developer Certified</text>
+  <defs>
+    <linearGradient id="hc-light-5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF7ED"/>
+    </linearGradient>
+  </defs>
+  <rect x="428" y="144" width="394" height="52" rx="10" fill="url(#hc-light-5)" stroke="#D97707" stroke-opacity="0.35"/>
+  <rect x="428" y="154" width="3.5" height="32" rx="1.75" fill="#D97707"/>
+  <text x="444" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1A1B23">IJETAE Journal</text>
+  <text x="808" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#904D00">2024</text>
+  <text x="444" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#595962">Published: Mobile Security Survey</text>
+  <defs>
+    <linearGradient id="hc-light-6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF1EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="208" width="394" height="52" rx="10" fill="url(#hc-light-6)" stroke="#DC2626" stroke-opacity="0.35"/>
+  <rect x="18" y="218" width="3.5" height="32" rx="1.75" fill="#DC2626"/>
+  <text x="34" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1A1B23">Springer CCIS</text>
+  <text x="398" y="230" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#B70011">2024</text>
+  <text x="34" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#595962">Published: ICAT 2023 Vol. 2050</text>
+  <defs>
+    <linearGradient id="hc-light-7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF7ED"/>
+    </linearGradient>
+  </defs>
+  <rect x="428" y="208" width="394" height="52" rx="10" fill="url(#hc-light-7)" stroke="#D97707" stroke-opacity="0.35"/>
+  <rect x="428" y="218" width="3.5" height="32" rx="1.75" fill="#D97707"/>
+  <text x="444" y="230" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#1A1B23">Reef Bot (Historical)</text>
+  <text x="808" y="230" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#904D00">2021–23</text>
+  <text x="444" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#595962">585K+ Users · 850+ Servers</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 34" width="62" height="34" role="img" aria-label="X">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#292931"/>
+      <stop offset="100%" stop-color="#1A1B23"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="61" height="33" rx="8" fill="url(#g)" stroke="#595962" stroke-width="1"/>
+  <text x="31.0" y="21.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.4" fill="#E3E1EC">X</text>
+</svg>
