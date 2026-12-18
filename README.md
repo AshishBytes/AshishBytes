@@ -87,7 +87,7 @@ I'm a software engineer focused on backend systems, automation pipelines, and lo
 
 <!-- meld:start -->
 
-- [MeldHop](https://github.com/AshishBytes/MeldHop) — Send files, links and clipboard text between your phone and PC over local Wi-Fi or a hotspot. [Stable v0.3.0 · 2026-12-17](https://github.com/AshishBytes/MeldHop/releases/tag/v0.3.0)
+- [MeldHop](https://github.com/AshishBytes/MeldHop) — Send files, links and clipboard text between your phone and PC over local Wi-Fi or a hotspot. [Stable v0.3.1 · 2026-12-18](https://github.com/AshishBytes/MeldHop/releases/tag/v0.3.1)
 - [MeldCut](https://github.com/AshishBytes/MeldCut) — Turn recordings into short videos. Trim clips, revise captions and render from a local editor or the command line. [Setup guide](https://github.com/AshishBytes/MeldCut#readme)
 
 <!-- meld:end -->
@@ -95,7 +95,7 @@ I'm a software engineer focused on backend systems, automation pipelines, and lo
 ### Ecosystem Breakdown
 
 - <img src="https://raw.githubusercontent.com/AshishBytes/MeldHop/main/assets/meldhop-256.png" alt="MeldHop logo" width="22" height="22" align="absmiddle" /> **[MeldHop](https://github.com/AshishBytes/MeldHop)** — `Rust` · `Kotlin` · `QUIC` · `rustls` · `SQLite` · `JNI`
-  - **Availability:** Stable **[v0.3.0](https://github.com/AshishBytes/MeldHop/releases/tag/v0.3.0)** ([Downloads](https://ashishbytes.github.io/MeldHop/#downloads)) for **Windows** (x64 & ARM64) and **Android** (ARM64, Android 7.0+).
+  - **Availability:** Stable **[v0.3.1](https://github.com/AshishBytes/MeldHop/releases/tag/v0.3.1)** ([Downloads](https://ashishbytes.github.io/MeldHop/#downloads)) for **Windows** (x64 & ARM64) and **Android** (ARM64, Android 7.0+).
   - **Architecture:** [Delivery & mTLS protocol](https://github.com/AshishBytes/MeldHop/blob/main/docs/protocol.md) — hash-verified transfers with storage receipts over local Wi-Fi or hotspot.
 - <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AshishBytes/MeldCut/master/web/public/branding/symbol-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AshishBytes/MeldCut/master/web/public/branding/symbol-light.svg" /><img src="https://raw.githubusercontent.com/AshishBytes/MeldCut/master/web/public/branding/readme-logo.png" alt="MeldCut logo" width="22" height="22" align="absmiddle" /></picture> **[MeldCut](https://github.com/AshishBytes/MeldCut)** — `Python 3.11+` · `FastAPI` · `React` · `TypeScript` · `Remotion` · `FFmpeg`
   - **Availability:** Source setup on **Windows** (`v0.1.0`, local CLI & React/FastAPI studio; no GitHub binary release yet).
