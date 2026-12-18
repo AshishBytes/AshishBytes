@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Ashish Singh — Software Engineer | Backend Systems, Automation, Local-first Applications">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#110D0A"/>
-      <stop offset="55%" stop-color="#1F1B17"/>
-      <stop offset="100%" stop-color="#231F1B"/>
+      <stop offset="0%" stop-color="#0D0E15"/>
+      <stop offset="55%" stop-color="#1A1B23"/>
+      <stop offset="100%" stop-color="#1E1F27"/>
     </linearGradient>
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C2410C"/>
-      <stop offset="55%" stop-color="#F26330"/>
-      <stop offset="100%" stop-color="#80D5CB"/>
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="55%" stop-color="#FA9129"/>
+      <stop offset="100%" stop-color="#FFB77D"/>
     </linearGradient>
     <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.30"/>
-      <stop offset="55%" stop-color="#F26330" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#007068" stop-opacity="0.28"/>
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#FA9129" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FFB77D" stop-opacity="0.22"/>
     </linearGradient>
     <linearGradient id="wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#007068" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#C2410C" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#80D5CB" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#D97707" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#DC2626" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFB4AB" stop-opacity="0.16"/>
     </linearGradient>
     <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#393430" stroke-width="0.7" stroke-opacity="0.5"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#292931" stroke-width="0.7" stroke-opacity="0.6"/>
     </pattern>
     <clipPath id="card-clip">
       <rect width="1200" height="280" rx="16"/>
@@ -33,9 +33,9 @@
     <rect width="1200" height="280" fill="url(#grid-dark)"/>
 
     <!-- Subtle ambient glows -->
-    <circle cx="180" cy="60" r="190" fill="#C2410C" opacity="0.13"/>
-    <circle cx="1020" cy="70" r="170" fill="#007068" opacity="0.14"/>
-    <circle cx="620" cy="240" r="180" fill="#F26330" opacity="0.08"/>
+    <circle cx="180" cy="60" r="190" fill="#DC2626" opacity="0.12"/>
+    <circle cx="1020" cy="70" r="170" fill="#FA9129" opacity="0.10"/>
+    <circle cx="620" cy="240" r="180" fill="#FFB4AB" opacity="0.06"/>
 
     <!-- Animated waves -->
     <path fill="url(#wave-1)">
@@ -58,34 +58,34 @@
 
     <!-- Subtle decorative terminal nodes on right -->
     <g opacity="0.8">
-      <circle cx="1060" cy="76" r="4" fill="#80D5CB">
+      <circle cx="1060" cy="76" r="4" fill="#FFB4AB">
         <animate attributeName="opacity" values="0.35;1;0.35" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1095" cy="108" r="3" fill="#FFB59D">
+      <circle cx="1095" cy="108" r="3" fill="#FFB77D">
         <animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.1s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1125" cy="68" r="3.5" fill="#F26330">
+      <circle cx="1125" cy="68" r="3.5" fill="#DC2626">
         <animate attributeName="opacity" values="0.4;0.95;0.4" dur="3.7s" repeatCount="indefinite"/>
       </circle>
-      <line x1="1060" y1="76" x2="1095" y2="108" stroke="#80D5CB" stroke-width="1" stroke-opacity="0.35"/>
-      <line x1="1095" y1="108" x2="1125" y2="68" stroke="#FFB59D" stroke-width="1" stroke-opacity="0.35"/>
+      <line x1="1060" y1="76" x2="1095" y2="108" stroke="#FFB4AB" stroke-width="1" stroke-opacity="0.35"/>
+      <line x1="1095" y1="108" x2="1125" y2="68" stroke="#FFB77D" stroke-width="1" stroke-opacity="0.35"/>
     </g>
 
     <!-- Pill badge -->
-    <rect x="72" y="48" width="152" height="28" rx="14" fill="#2E2925" stroke="#59413A" stroke-width="1"/>
-    <circle cx="88" cy="62" r="4" fill="#80D5CB">
+    <rect x="72" y="48" width="152" height="28" rx="14" fill="#292931" stroke="#34343C" stroke-width="1"/>
+    <circle cx="88" cy="62" r="4" fill="#FA9129">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="100" y="66.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#FFB59D">@AshishBytes</text>
+    <text x="100" y="66.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#FFB4AB">@AshishBytes</text>
 
     <!-- Main Name -->
     <text x="72" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#FFFFFF">Ashish Singh</text>
 
     <!-- Role & Tagline -->
-    <text x="72" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#FFB59D">Software Engineer</text>
-    <text x="72" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#CEC5BF" letter-spacing="0.4">Backend Systems  •  Automation  •  Local-first Applications</text>
+    <text x="72" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#FFB4AB">Software Engineer</text>
+    <text x="72" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#C7C5D0" letter-spacing="0.4">Backend Systems  •  Automation  •  Local-first Applications</text>
 
     <!-- Subtle outer border -->
-    <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#59413A" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#34343C" stroke-width="1"/>
   </g>
 </svg>

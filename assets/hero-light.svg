@@ -2,26 +2,26 @@
   <defs>
     <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#FCF2EB"/>
-      <stop offset="100%" stop-color="#F6ECE6"/>
+      <stop offset="60%" stop-color="#F4F2FD"/>
+      <stop offset="100%" stop-color="#FFEDEA"/>
     </linearGradient>
     <linearGradient id="accent-grad-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9B2F00"/>
-      <stop offset="55%" stop-color="#C2410C"/>
-      <stop offset="100%" stop-color="#006A63"/>
+      <stop offset="0%" stop-color="#B70011"/>
+      <stop offset="55%" stop-color="#D97707"/>
+      <stop offset="100%" stop-color="#595962"/>
     </linearGradient>
     <linearGradient id="wave-1-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#F26330" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#006A63" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.13"/>
+      <stop offset="55%" stop-color="#FA9129" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#595962" stop-opacity="0.12"/>
     </linearGradient>
     <linearGradient id="wave-2-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#006A63" stop-opacity="0.10"/>
-      <stop offset="50%" stop-color="#9B2F00" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#5A544F" stop-opacity="0.09"/>
+      <stop offset="0%" stop-color="#904D00" stop-opacity="0.09"/>
+      <stop offset="50%" stop-color="#B70011" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#595962" stop-opacity="0.08"/>
     </linearGradient>
     <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E1BFB5" stroke-width="0.7" stroke-opacity="0.45"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6BDB8" stroke-width="0.7" stroke-opacity="0.45"/>
     </pattern>
     <clipPath id="card-clip-l">
       <rect width="1200" height="280" rx="16"/>
@@ -33,9 +33,9 @@
     <rect width="1200" height="280" fill="url(#grid-light)"/>
 
     <!-- Subtle ambient glows -->
-    <circle cx="180" cy="60" r="190" fill="#C2410C" opacity="0.07"/>
-    <circle cx="1020" cy="70" r="170" fill="#006A63" opacity="0.07"/>
-    <circle cx="620" cy="240" r="180" fill="#F26330" opacity="0.05"/>
+    <circle cx="180" cy="60" r="190" fill="#DC2626" opacity="0.06"/>
+    <circle cx="1020" cy="70" r="170" fill="#D97707" opacity="0.06"/>
+    <circle cx="620" cy="240" r="180" fill="#595962" opacity="0.05"/>
 
     <!-- Animated waves -->
     <path fill="url(#wave-1-l)">
@@ -58,34 +58,34 @@
 
     <!-- Subtle decorative terminal nodes on right -->
     <g opacity="0.8">
-      <circle cx="1060" cy="76" r="4" fill="#006A63">
+      <circle cx="1060" cy="76" r="4" fill="#B70011">
         <animate attributeName="opacity" values="0.35;1;0.35" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1095" cy="108" r="3" fill="#9B2F00">
+      <circle cx="1095" cy="108" r="3" fill="#904D00">
         <animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.1s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1125" cy="68" r="3.5" fill="#C2410C">
+      <circle cx="1125" cy="68" r="3.5" fill="#595962">
         <animate attributeName="opacity" values="0.4;0.95;0.4" dur="3.7s" repeatCount="indefinite"/>
       </circle>
-      <line x1="1060" y1="76" x2="1095" y2="108" stroke="#006A63" stroke-width="1" stroke-opacity="0.3"/>
-      <line x1="1095" y1="108" x2="1125" y2="68" stroke="#9B2F00" stroke-width="1" stroke-opacity="0.3"/>
+      <line x1="1060" y1="76" x2="1095" y2="108" stroke="#B70011" stroke-width="1" stroke-opacity="0.3"/>
+      <line x1="1095" y1="108" x2="1125" y2="68" stroke="#904D00" stroke-width="1" stroke-opacity="0.3"/>
     </g>
 
     <!-- Pill badge -->
-    <rect x="72" y="48" width="152" height="28" rx="14" fill="#FFDBD0" stroke="#E1BFB5" stroke-width="1"/>
-    <circle cx="88" cy="62" r="4" fill="#832600">
+    <rect x="72" y="48" width="152" height="28" rx="14" fill="#FFDAD6" stroke="#E6BDB8" stroke-width="1"/>
+    <circle cx="88" cy="62" r="4" fill="#93000B">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="100" y="66.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#832600">@AshishBytes</text>
+    <text x="100" y="66.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#93000B">@AshishBytes</text>
 
     <!-- Main Name -->
-    <text x="72" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#1F1B17">Ashish Singh</text>
+    <text x="72" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#1A1B23">Ashish Singh</text>
 
     <!-- Role & Tagline -->
-    <text x="72" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#9B2F00">Software Engineer</text>
-    <text x="72" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#59413A" letter-spacing="0.4">Backend Systems  •  Automation  •  Local-first Applications</text>
+    <text x="72" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#B70011">Software Engineer</text>
+    <text x="72" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#46464F" letter-spacing="0.4">Backend Systems  •  Automation  •  Local-first Applications</text>
 
     <!-- Subtle outer border -->
-    <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#E1BFB5" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#E6BDB8" stroke-width="1"/>
   </g>
 </svg>
