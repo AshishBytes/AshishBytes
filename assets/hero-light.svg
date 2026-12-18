@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Ashish Singh — Software Engineer | Backend Systems, Automation, Local-first Applications">
   <defs>
     <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="55%" stop-color="#EFF6FF"/>
-      <stop offset="100%" stop-color="#EEF2FF"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FCF2EB"/>
+      <stop offset="100%" stop-color="#F6ECE6"/>
     </linearGradient>
     <linearGradient id="accent-grad-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#204ED6"/>
-      <stop offset="50%" stop-color="#0891B2"/>
-      <stop offset="100%" stop-color="#713AC5"/>
+      <stop offset="0%" stop-color="#9B2F00"/>
+      <stop offset="55%" stop-color="#C2410C"/>
+      <stop offset="100%" stop-color="#006A63"/>
     </linearGradient>
     <linearGradient id="wave-1-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#204ED6" stop-opacity="0.16"/>
-      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#713AC5" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#F26330" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#006A63" stop-opacity="0.14"/>
     </linearGradient>
     <linearGradient id="wave-2-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#713AC5" stop-opacity="0.10"/>
-      <stop offset="50%" stop-color="#204ED6" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0891B2" stop-opacity="0.10"/>
+      <stop offset="0%" stop-color="#006A63" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#9B2F00" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#5A544F" stop-opacity="0.09"/>
     </linearGradient>
     <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="0.7" stroke-opacity="0.5"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E1BFB5" stroke-width="0.7" stroke-opacity="0.45"/>
     </pattern>
     <clipPath id="card-clip-l">
       <rect width="1200" height="280" rx="16"/>
@@ -33,9 +33,9 @@
     <rect width="1200" height="280" fill="url(#grid-light)"/>
 
     <!-- Subtle ambient glows -->
-    <circle cx="180" cy="60" r="190" fill="#3B82F6" opacity="0.08"/>
-    <circle cx="1020" cy="70" r="170" fill="#713AC5" opacity="0.08"/>
-    <circle cx="620" cy="240" r="180" fill="#06B6D4" opacity="0.06"/>
+    <circle cx="180" cy="60" r="190" fill="#C2410C" opacity="0.07"/>
+    <circle cx="1020" cy="70" r="170" fill="#006A63" opacity="0.07"/>
+    <circle cx="620" cy="240" r="180" fill="#F26330" opacity="0.05"/>
 
     <!-- Animated waves -->
     <path fill="url(#wave-1-l)">
@@ -58,34 +58,34 @@
 
     <!-- Subtle decorative terminal nodes on right -->
     <g opacity="0.8">
-      <circle cx="1060" cy="76" r="4" fill="#0891B2">
+      <circle cx="1060" cy="76" r="4" fill="#006A63">
         <animate attributeName="opacity" values="0.35;1;0.35" dur="3.2s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1095" cy="108" r="3" fill="#204ED6">
+      <circle cx="1095" cy="108" r="3" fill="#9B2F00">
         <animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.1s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1125" cy="68" r="3.5" fill="#713AC5">
+      <circle cx="1125" cy="68" r="3.5" fill="#C2410C">
         <animate attributeName="opacity" values="0.4;0.95;0.4" dur="3.7s" repeatCount="indefinite"/>
       </circle>
-      <line x1="1060" y1="76" x2="1095" y2="108" stroke="#204ED6" stroke-width="1" stroke-opacity="0.3"/>
-      <line x1="1095" y1="108" x2="1125" y2="68" stroke="#713AC5" stroke-width="1" stroke-opacity="0.3"/>
+      <line x1="1060" y1="76" x2="1095" y2="108" stroke="#006A63" stroke-width="1" stroke-opacity="0.3"/>
+      <line x1="1095" y1="108" x2="1125" y2="68" stroke="#9B2F00" stroke-width="1" stroke-opacity="0.3"/>
     </g>
 
     <!-- Pill badge -->
-    <rect x="72" y="48" width="152" height="28" rx="14" fill="#FFFFFF" stroke="#204ED6" stroke-opacity="0.3" stroke-width="1"/>
-    <circle cx="88" cy="62" r="4" fill="#204ED6">
+    <rect x="72" y="48" width="152" height="28" rx="14" fill="#FFDBD0" stroke="#E1BFB5" stroke-width="1"/>
+    <circle cx="88" cy="62" r="4" fill="#832600">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="100" y="66.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#1E3A8A">@AshishBytes</text>
+    <text x="100" y="66.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#832600">@AshishBytes</text>
 
     <!-- Main Name -->
-    <text x="72" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#0F172A">Ashish Singh</text>
+    <text x="72" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#1F1B17">Ashish Singh</text>
 
     <!-- Role & Tagline -->
-    <text x="72" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#204ED6">Software Engineer</text>
-    <text x="72" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#334155" letter-spacing="0.4">Backend Systems  •  Automation  •  Local-first Applications</text>
+    <text x="72" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#9B2F00">Software Engineer</text>
+    <text x="72" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#59413A" letter-spacing="0.4">Backend Systems  •  Automation  •  Local-first Applications</text>
 
     <!-- Subtle outer border -->
-    <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#E1BFB5" stroke-width="1"/>
   </g>
 </svg>

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Footer wave">
   <defs>
     <linearGradient id="f-grad-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#204ED6" stop-opacity="0.28"/>
-      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#713AC5" stop-opacity="0.28"/>
+      <stop offset="0%" stop-color="#C2410C" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#F26330" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#006A63" stop-opacity="0.24"/>
     </linearGradient>
     <linearGradient id="f-grad-l2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EFF6FF" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#EDE9FE" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#FFF8F5" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#FCF2EB" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F6ECE6" stop-opacity="0.95"/>
     </linearGradient>
     <clipPath id="f-clip-l">
       <rect width="1200" height="120" rx="14"/>

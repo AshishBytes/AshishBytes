@@ -127,13 +127,13 @@ function escapeXml(str) {
 
 function buildStatsSvg(mode) {
   const isDark = mode === 'dark';
-  const bg = isDark ? '#0B1120' : '#FFFFFF';
-  const cardBg = isDark ? '#111827' : '#F8FAFC';
-  const border = isDark ? '#1E293B' : '#E2E8F0';
-  const titleColor = isDark ? '#F8FAFC' : '#0F172A';
-  const muted = isDark ? '#94A3B8' : '#64748B';
-  const accent = isDark ? '#22D3EE' : '#204ED6';
-  const accent2 = isDark ? '#8B5CF6' : '#713AC5';
+  const bg = isDark ? '#17130F' : '#FFF8F5';
+  const cardBg = isDark ? '#231F1B' : '#F6ECE6';
+  const border = isDark ? '#393430' : '#E2D8D2';
+  const titleColor = isDark ? '#EAE1DA' : '#1F1B17';
+  const muted = isDark ? '#CEC5BF' : '#5A544F';
+  const accent = isDark ? '#FFB59D' : '#9B2F00';
+  const accent2 = isDark ? '#80D5CB' : '#006A63';
 
   const W = 840;
   const H = 220;
@@ -201,14 +201,14 @@ function buildStatsSvg(mode) {
 
 function buildActivitySvg(mode) {
   const isDark = mode === 'dark';
-  const bg = isDark ? '#0B1120' : '#FFFFFF';
-  const border = isDark ? '#1E293B' : '#E2E8F0';
-  const titleColor = isDark ? '#F8FAFC' : '#0F172A';
-  const muted = isDark ? '#94A3B8' : '#64748B';
-  const grid = isDark ? '#1E293B' : '#F1F5F9';
-  const line = isDark ? '#22D3EE' : '#204ED6';
-  const pointFill = isDark ? '#38BDF8' : '#204ED6';
-  const areaTop = isDark ? '#06B6D4' : '#3B82F6';
+  const bg = isDark ? '#17130F' : '#FFF8F5';
+  const border = isDark ? '#393430' : '#E2D8D2';
+  const titleColor = isDark ? '#EAE1DA' : '#1F1B17';
+  const muted = isDark ? '#CEC5BF' : '#5A544F';
+  const grid = isDark ? '#231F1B' : '#F6ECE6';
+  const line = isDark ? '#80D5CB' : '#006A63';
+  const pointFill = isDark ? '#FFB59D' : '#C2410C';
+  const areaTop = isDark ? '#007068' : '#006A63';
 
   const W = 840;
   const H = 240;
@@ -277,13 +277,13 @@ function buildActivitySvg(mode) {
 
 function buildGridSnakeSvg(mode) {
   const isDark = mode === 'dark';
-  const bg = isDark ? '#0B1120' : '#FFFFFF';
-  const border = isDark ? '#1E293B' : '#E2E8F0';
-  const emptyCell = isDark ? '#161B22' : '#EBEDF0';
+  const bg = isDark ? '#17130F' : '#FFF8F5';
+  const border = isDark ? '#393430' : '#E2D8D2';
+  const emptyCell = isDark ? '#231F1B' : '#F6ECE6';
   const levels = isDark
-    ? ['#161B22', '#0E4429', '#006D32', '#26A641', '#39D353']
-    : ['#EBEDF0', '#9BE9A8', '#40C463', '#30A14E', '#216E39'];
-  const snakeColor = isDark ? '#22D3EE' : '#204ED6';
+    ? ['#231F1B', '#004D47', '#007068', '#009E93', '#80D5CB']
+    : ['#F6ECE6', '#B2E5DF', '#4DB6AC', '#00897B', '#006A63'];
+  const snakeColor = isDark ? '#FFB59D' : '#C2410C';
 
   const weeks = calendar.weeks.slice(-52);
   const cell = 11;
