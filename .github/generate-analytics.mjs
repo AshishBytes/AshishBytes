@@ -132,8 +132,8 @@ function buildStatsSvg(mode) {
   const border = isDark ? '#1E293B' : '#E2E8F0';
   const titleColor = isDark ? '#F8FAFC' : '#0F172A';
   const muted = isDark ? '#94A3B8' : '#64748B';
-  const accent = isDark ? '#22D3EE' : '#204ED6';
-  const accent2 = isDark ? '#8B5CF6' : '#713AC5';
+  const accent = isDark ? '#38BDF8' : '#204ED6';
+  const accent2 = isDark ? '#F97316' : '#EA580C';
 
   const W = 840;
   const H = 220;

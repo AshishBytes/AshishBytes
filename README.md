@@ -14,7 +14,7 @@
   <br />
 
   <img src="https://komarev.com/ghpvc/?username=AshishBytes&color=204ED6&style=for-the-badge&label=PROFILE+VIEWS" alt="GitHub Profile Views Counter" />
-  <img src="https://img.shields.io/badge/UTC%2B5%3A30-India-1E293B?style=for-the-badge&logo=googlemaps&logoColor=22D3EE" alt="Location: India (UTC+5:30)" />
+  <img src="https://img.shields.io/badge/UTC%2B5%3A30-India-1E293B?style=for-the-badge&logo=googlemaps&logoColor=F97316" alt="Location: India (UTC+5:30)" />
 
   <br /><br />
 
@@ -22,16 +22,16 @@
     <img src="https://img.shields.io/badge/Portfolio-204ED6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
   </a>
   <a href="https://ashishlinks.vercel.app">
-    <img src="https://img.shields.io/badge/Links-713AC5?style=for-the-badge&logo=linktree&logoColor=white" alt="All Links" />
+    <img src="https://img.shields.io/badge/Links-EA580C?style=for-the-badge&logo=linktree&logoColor=white" alt="All Links" />
   </a>
   <a href="https://www.linkedin.com/in/ashishbytes/">
-    <img src="https://img.shields.io/badge/LinkedIn-182848?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn Profile" />
+    <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn Profile" />
   </a>
   <a href="https://x.com/ashishbytes">
     <img src="https://img.shields.io/badge/X-1E293B?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter) Profile" />
   </a>
   <a href="mailto:official.ashishbytes@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ashish Singh" />
+    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=F97316" alt="Email Ashish Singh" />
   </a>
 </div>
 
@@ -65,20 +65,20 @@ I'm a software engineer focused on backend systems, automation pipelines, and lo
 
 <div align="center">
   <a href="https://github.com/AshishBytes/Gasless-Forwarder">
-    <img src="https://img.shields.io/badge/HackIITK_2025-Top_54_Finalist_%26_Runner--Up-713AC5?style=for-the-badge" alt="HackIITK 2025 Grand Finale Top 54 and Blockchain Track Runner-Up" />
+    <img src="https://img.shields.io/badge/HackIITK_2025-Top_54_Finalist_%26_Runner--Up-EA580C?style=for-the-badge" alt="HackIITK 2025 Grand Finale Top 54 and Blockchain Track Runner-Up" />
   </a>
   <img src="https://img.shields.io/badge/Google_Kick_Start-Round_B_Rank_432_(Top_0.8%25)-204ED6?style=for-the-badge&logo=google&logoColor=white" alt="Google Kick Start Round B Global Rank 432" />
   <img src="https://img.shields.io/badge/Microsoft_AZ--900-Azure_Fundamentals-204ED6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Certified Azure Fundamentals AZ-900" />
-  <img src="https://img.shields.io/badge/Google_Cloud-Cloud_Digital_Leader-204ED6?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Digital Leader" />
-  <img src="https://img.shields.io/badge/Blue_Prism-Foundation_Developer-182848?style=for-the-badge" alt="Blue Prism Foundation Developer" />
+  <img src="https://img.shields.io/badge/Google_Cloud-Cloud_Digital_Leader-1E293B?style=for-the-badge&logo=googlecloud&logoColor=38BDF8" alt="Google Cloud Digital Leader" />
+  <img src="https://img.shields.io/badge/Blue_Prism-Foundation_Developer-1E293B?style=for-the-badge" alt="Blue Prism Foundation Developer" />
   <a href="https://doi.org/10.46338/ijetae0224_04">
-    <img src="https://img.shields.io/badge/Publication-IJETAE_2024-0891B2?style=for-the-badge" alt="IJETAE 2024 Publication" />
+    <img src="https://img.shields.io/badge/Publication-IJETAE_2024-EA580C?style=for-the-badge" alt="IJETAE 2024 Publication" />
   </a>
   <a href="https://link.springer.com/chapter/10.1007/978-3-031-58953-9_6">
-    <img src="https://img.shields.io/badge/Publication-Springer_CCIS_2024-0891B2?style=for-the-badge&logo=springer&logoColor=white" alt="Springer CCIS Vol. 2050 Publication" />
+    <img src="https://img.shields.io/badge/Publication-Springer_CCIS_2024-EA580C?style=for-the-badge&logo=springer&logoColor=white" alt="Springer CCIS Vol. 2050 Publication" />
   </a>
   <a href="https://github.com/AshishBytes/Reef-Bot">
-    <img src="https://img.shields.io/badge/Reef_Bot_(2021--2023)-585K%2B_Historical_Users_%C2%B7_850%2B_Servers-1E293B?style=for-the-badge&logo=discord&logoColor=white" alt="Reef Bot historical reach: 585K+ users across 850+ servers (2021-2023)" />
+    <img src="https://img.shields.io/badge/Reef_Bot_(2021--2023)-585K%2B_Historical_Users_%C2%B7_850%2B_Servers-1E293B?style=for-the-badge&logo=discord&logoColor=38BDF8" alt="Reef Bot historical reach: 585K+ users across 850+ servers (2021-2023)" />
   </a>
 </div>
 
@@ -150,70 +150,70 @@ I'm a software engineer focused on backend systems, automation pipelines, and lo
 
 ### Languages
 <p align="left">
-  <img src="https://img.shields.io/badge/Rust-1E293B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Kotlin-713AC5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Rust-EA580C?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Kotlin-204ED6?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Python-204ED6?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-204ED6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-182848?style=for-the-badge&logo=javascript&logoColor=38BDF8" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-182848?style=for-the-badge&logo=c&logoColor=38BDF8" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-182848?style=for-the-badge&logo=cplusplus&logoColor=38BDF8" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=F97316" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=F97316" alt="Java" />
+  <img src="https://img.shields.io/badge/C-1E293B?style=for-the-badge&logo=c&logoColor=38BDF8" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-1E293B?style=for-the-badge&logo=cplusplus&logoColor=38BDF8" alt="C++" />
   <img src="https://img.shields.io/badge/Solidity-1E293B?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
 </p>
 
 ### Backend & APIs
 <p align="left">
-  <img src="https://img.shields.io/badge/FastAPI-0891B2?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-182848?style=for-the-badge&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
+  <img src="https://img.shields.io/badge/FastAPI-204ED6?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-1E293B?style=for-the-badge&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-1E293B?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Discord.js-713AC5?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
-  <img src="https://img.shields.io/badge/Hardhat-1E293B?style=for-the-badge&logo=ethereum&logoColor=38BDF8" alt="Hardhat" />
+  <img src="https://img.shields.io/badge/Discord.js-1E293B?style=for-the-badge&logo=discord&logoColor=38BDF8" alt="Discord.js" />
+  <img src="https://img.shields.io/badge/Hardhat-1E293B?style=for-the-badge&logo=ethereum&logoColor=F97316" alt="Hardhat" />
 </p>
 
 ### Frontend
 <p align="left">
-  <img src="https://img.shields.io/badge/React-1E293B?style=for-the-badge&logo=react&logoColor=38BDF8" alt="React" />
+  <img src="https://img.shields.io/badge/React-204ED6?style=for-the-badge&logo=react&logoColor=white" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-1E293B?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vite-713AC5?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/HTML5-182848?style=for-the-badge&logo=html5&logoColor=38BDF8" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-204ED6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Streamlit-1E293B?style=for-the-badge&logo=streamlit&logoColor=38BDF8" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Vite-EA580C?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-204ED6?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-1E293B?style=for-the-badge&logo=html5&logoColor=F97316" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1E293B?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Streamlit-1E293B?style=for-the-badge&logo=streamlit&logoColor=F97316" alt="Streamlit" />
 </p>
 
 ### Desktop & Mobile
 <p align="left">
-  <img src="https://img.shields.io/badge/Android-0891B2?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Android-204ED6?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Windows-204ED6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Flutter-182848?style=for-the-badge&logo=flutter&logoColor=38BDF8" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Remotion-204ED6?style=for-the-badge&logo=remotion&logoColor=white" alt="Remotion" />
+  <img src="https://img.shields.io/badge/Flutter-1E293B?style=for-the-badge&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Remotion-EA580C?style=for-the-badge&logo=remotion&logoColor=white" alt="Remotion" />
 </p>
 
 ### Databases
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-204ED6?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-182848?style=for-the-badge&logo=mongodb&logoColor=38BDF8" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MongoDB-1E293B?style=for-the-badge&logo=mongodb&logoColor=38BDF8" alt="MongoDB" />
   <img src="https://img.shields.io/badge/SQLite-1E293B?style=for-the-badge&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
-  <img src="https://img.shields.io/badge/MySQL-0891B2?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Appwrite-713AC5?style=for-the-badge&logo=appwrite&logoColor=white" alt="Appwrite" />
+  <img src="https://img.shields.io/badge/MySQL-1E293B?style=for-the-badge&logo=mysql&logoColor=F97316" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Appwrite-EA580C?style=for-the-badge&logo=appwrite&logoColor=white" alt="Appwrite" />
 </p>
 
 ### Cloud & DevOps
 <p align="left">
   <img src="https://img.shields.io/badge/Azure-204ED6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
   <img src="https://img.shields.io/badge/Google_Cloud-204ED6?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Docker-0891B2?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Terraform-713AC5?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-182848?style=for-the-badge&logo=githubactions&logoColor=38BDF8" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=38BDF8" alt="Docker" />
+  <img src="https://img.shields.io/badge/Terraform-EA580C?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-1E293B?style=for-the-badge&logo=githubactions&logoColor=38BDF8" alt="GitHub Actions" />
 </p>
 
 ### AI, Media & Automation
 <p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-1E293B?style=for-the-badge&logo=pytorch&logoColor=38BDF8" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-182848?style=for-the-badge&logo=tensorflow&logoColor=38BDF8" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/HuggingFace-1E293B?style=for-the-badge&logo=huggingface&logoColor=38BDF8" alt="HuggingFace" />
-  <img src="https://img.shields.io/badge/FFmpeg-0891B2?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-  <img src="https://img.shields.io/badge/Playwright-182848?style=for-the-badge&logo=playwright&logoColor=38BDF8" alt="Playwright" />
+  <img src="https://img.shields.io/badge/PyTorch-EA580C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-1E293B?style=for-the-badge&logo=tensorflow&logoColor=F97316" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/HuggingFace-1E293B?style=for-the-badge&logo=huggingface&logoColor=F97316" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/FFmpeg-1E293B?style=for-the-badge&logo=ffmpeg&logoColor=38BDF8" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Playwright-1E293B?style=for-the-badge&logo=playwright&logoColor=38BDF8" alt="Playwright" />
 </p>
 
 ---
@@ -253,19 +253,19 @@ I'm a software engineer focused on backend systems, automation pipelines, and lo
     <img src="https://img.shields.io/badge/Portfolio-204ED6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://ashishlinks.vercel.app">
-    <img src="https://img.shields.io/badge/Links-713AC5?style=for-the-badge&logo=linktree&logoColor=white" alt="All Links" />
+    <img src="https://img.shields.io/badge/Links-EA580C?style=for-the-badge&logo=linktree&logoColor=white" alt="All Links" />
   </a>
   <a href="https://github.com/AshishBytes">
     <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/ashishbytes/">
-    <img src="https://img.shields.io/badge/LinkedIn-182848?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
   <a href="https://x.com/ashishbytes">
     <img src="https://img.shields.io/badge/X-1E293B?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="mailto:official.ashishbytes@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=F97316" alt="Email" />
   </a>
 </div>
 

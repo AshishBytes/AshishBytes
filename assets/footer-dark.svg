@@ -2,13 +2,13 @@
   <defs>
     <linearGradient id="f-grad-d" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#204ED6" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#713AC5" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0.70"/>
     </linearGradient>
     <linearGradient id="f-grad-d2" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0B1120" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#152244" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#1B1638" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#0F172A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.95"/>
     </linearGradient>
     <clipPath id="f-clip-d">
       <rect width="1200" height="120" rx="14"/>

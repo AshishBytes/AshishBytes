@@ -7,18 +7,18 @@
     </linearGradient>
     <linearGradient id="accent-grad-l" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#204ED6"/>
-      <stop offset="50%" stop-color="#0891B2"/>
-      <stop offset="100%" stop-color="#713AC5"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#EA580C"/>
     </linearGradient>
     <linearGradient id="wave-1-l" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#204ED6" stop-opacity="0.16"/>
-      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#713AC5" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0.14"/>
     </linearGradient>
     <linearGradient id="wave-2-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#713AC5" stop-opacity="0.10"/>
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.09"/>
       <stop offset="50%" stop-color="#204ED6" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0891B2" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.10"/>
     </linearGradient>
     <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="0.7" stroke-opacity="0.5"/>
@@ -34,8 +34,8 @@
 
     <!-- Subtle ambient glows -->
     <circle cx="180" cy="60" r="190" fill="#3B82F6" opacity="0.08"/>
-    <circle cx="1020" cy="70" r="170" fill="#713AC5" opacity="0.08"/>
-    <circle cx="620" cy="240" r="180" fill="#06B6D4" opacity="0.06"/>
+    <circle cx="1020" cy="70" r="170" fill="#F97316" opacity="0.07"/>
+    <circle cx="620" cy="240" r="180" fill="#0284C7" opacity="0.05"/>
 
     <!-- Animated waves -->
     <path fill="url(#wave-1-l)">
@@ -64,11 +64,11 @@
       <circle cx="1095" cy="108" r="3" fill="#204ED6">
         <animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.1s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1125" cy="68" r="3.5" fill="#713AC5">
+      <circle cx="1125" cy="68" r="3.5" fill="#EA580C">
         <animate attributeName="opacity" values="0.4;0.95;0.4" dur="3.7s" repeatCount="indefinite"/>
       </circle>
       <line x1="1060" y1="76" x2="1095" y2="108" stroke="#204ED6" stroke-width="1" stroke-opacity="0.3"/>
-      <line x1="1095" y1="108" x2="1125" y2="68" stroke="#713AC5" stroke-width="1" stroke-opacity="0.3"/>
+      <line x1="1095" y1="108" x2="1125" y2="68" stroke="#EA580C" stroke-width="1" stroke-opacity="0.3"/>
     </g>
 
     <!-- Pill badge -->
