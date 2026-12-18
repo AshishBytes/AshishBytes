@@ -1,0 +1,48 @@
+name: Generate GitHub analytics SVGs
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-analytics
+  cancel-in-progress: true
+
+jobs:
+  analytics:
+    if: github.repository == 'AshishBytes/AshishBytes' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+
+      - name: Generate activity graph SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/generate-analytics.mjs
+
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: AshishBytes
+          outputs: |
+            assets/snake-light.svg
+            assets/snake-dark.svg?palette=github-dark
+
+      - name: Commit updated analytics SVGs
+        run: |
+          git add assets/stats-dark.svg assets/stats-light.svg assets/activity-graph-dark.svg assets/activity-graph-light.svg assets/snake-dark.svg assets/snake-light.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update GitHub analytics SVGs [skip ci]"
+          git push origin HEAD:main
