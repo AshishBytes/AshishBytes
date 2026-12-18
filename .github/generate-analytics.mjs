@@ -72,7 +72,6 @@ const recent = allDays.slice(-31);
 const total31 = recent.reduce((acc, d) => acc + d.contributionCount, 0);
 const maxCount = Math.max(1, ...recent.map((d) => d.contributionCount));
 
-// Compute current and longest streaks from the 1-year calendar
 let longestStreak = 0;
 let running = 0;
 for (const d of allDays) {
@@ -88,20 +87,18 @@ for (let i = allDays.length - 1; i >= 0; i -= 1) {
   if (allDays[i].contributionCount > 0) {
     currentStreak += 1;
   } else if (i === allDays.length - 1) {
-    // Allow today to still have 0 contributions without breaking yesterday's streak
     continue;
   } else {
     break;
   }
 }
 
-// Aggregate public repo stats & languages
 const publicRepos = user.repositories.totalCount;
 const totalStars = user.repositories.nodes.reduce((sum, r) => sum + r.stargazerCount, 0);
 const langMap = new Map();
 for (const repo of user.repositories.nodes) {
   for (const edge of repo.languages.edges) {
-    const prev = langMap.get(edge.node.name) || { size: 0, color: edge.node.color || '#3B82F6' };
+    const prev = langMap.get(edge.node.name) || { size: 0 };
     prev.size += edge.size;
     langMap.set(edge.node.name, prev);
   }
@@ -112,7 +109,6 @@ const topLangs = Array.from(langMap.entries())
   .slice(0, 6)
   .map(([name, info]) => ({
     name,
-    color: info.color,
     pct: ((info.size / totalLangSize) * 100).toFixed(1),
     ratio: info.size / totalLangSize,
   }));
@@ -127,95 +123,85 @@ function escapeXml(str) {
 
 function buildStatsSvg(mode) {
   const isDark = mode === 'dark';
-  const bg = isDark ? '#0B1120' : '#FFFFFF';
-  const cardBg = isDark ? '#111827' : '#F8FAFC';
-  const border = isDark ? '#1E293B' : '#E2E8F0';
-  const titleColor = isDark ? '#F8FAFC' : '#0F172A';
-  const muted = isDark ? '#94A3B8' : '#64748B';
-  const accent = isDark ? '#22D3EE' : '#204ED6';
-  const accent2 = isDark ? '#8B5CF6' : '#713AC5';
+  const bg = isDark ? '#111425' : '#FFFFFF';
+  const subBg = isDark ? '#161B2E' : '#F8F9FC';
+  const border = isDark ? '#242B3D' : '#E2E6F0';
+  const primary = isDark ? '#E6EDF3' : '#111425';
+  const secondary = isDark ? '#94A3B8' : '#475569';
+  const muted = isDark ? '#64748B' : '#64748B';
+  const accent = isDark ? '#38BDF8' : '#204ED6';
+  const trackBg = isDark ? '#1E2538' : '#E2E8F0';
+  const neutralBar = isDark ? '#475569' : '#94A3B8';
 
   const W = 840;
-  const H = 220;
+  const H = 224;
 
-  const cards = [
-    { label: 'YEAR CONTRIBUTIONS', value: String(calendar.totalContributions), sub: `${total31} in last 31d` },
-    { label: 'CURRENT STREAK', value: `${currentStreak}d`, sub: `Longest: ${longestStreak}d` },
-    { label: 'PUBLIC REPOS', value: String(publicRepos), sub: `${totalStars} stars earned` },
-    { label: 'COMMITS / PRS', value: `${user.contributionsCollection.totalCommitContributions}`, sub: `${user.contributionsCollection.totalPullRequestContributions} PRs this yr` },
+  const rows = [
+    { label: 'Current streak', val: `${currentStreak} days (longest ${longestStreak}d)` },
+    { label: 'Public repositories', val: `${publicRepos} (${totalStars} stars)` },
+    { label: 'Commits / PRs (1y)', val: `${user.contributionsCollection.totalCommitContributions} / ${user.contributionsCollection.totalPullRequestContributions}` },
   ];
 
-  const cardW = 186;
-  const gap = 16;
-  const startX = 24;
+  const maxRatio = Math.max(0.01, topLangs[0]?.ratio || 1);
+  const barMaxW = 192;
 
-  // Stacked language bar
-  const barW = W - 48;
-  let barCursor = 24;
-  const barSegments = topLangs.map((l) => {
-    const w = Math.max(4, l.ratio * barW);
-    const seg = `<rect x="${barCursor.toFixed(1)}" y="158" width="${w.toFixed(1)}" height="8" fill="${escapeXml(l.color)}"/>`;
-    barCursor += w;
-    return seg;
-  });
-
-  const legendItems = topLangs.map((l, idx) => {
-    const x = 24 + idx * 132;
-    return `<circle cx="${x + 5}" cy="188" r="4.5" fill="${escapeXml(l.color)}"/>
-    <text x="${x + 14}" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="${titleColor}">${escapeXml(l.name)} <tspan fill="${muted}">${l.pct}%</tspan></text>`;
-  });
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="AshishBytes GitHub Overview and Top Languages">
-  <defs>
-    <clipPath id="bar-clip-${mode}">
-      <rect x="24" y="158" width="${barW}" height="8" rx="4"/>
-    </clipPath>
-    <linearGradient id="top-bar-${mode}" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${accent}"/>
-      <stop offset="100%" stop-color="${accent2}"/>
-    </linearGradient>
-  </defs>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="AshishBytes GitHub overview and top languages">
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${bg}" stroke="${border}"/>
-  <rect x="0" y="0" width="${W}" height="3" rx="1.5" fill="url(#top-bar-${mode})"/>
-  <text x="24" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="${titleColor}">GitHub Overview &amp; Top Languages</text>
-  <text x="${W - 24}" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="${muted}">@${USERNAME} · public repositories</text>
 
-  ${cards
-    .map((c, i) => {
-      const x = startX + i * (cardW + gap);
-      return `<rect x="${x}" y="46" width="${cardW}" height="78" rx="8" fill="${cardBg}" stroke="${border}"/>
-  <text x="${x + 14}" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="${muted}">${escapeXml(c.label)}</text>
-  <text x="${x + 14}" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="${accent}">${escapeXml(c.value)}</text>
-  <text x="${x + 14}" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="${muted}">${escapeXml(c.sub)}</text>`;
+  <!-- Left column: overview summary -->
+  <text x="24" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="${primary}">GitHub overview</text>
+  <text x="24" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="${muted}">@${USERNAME} · public repositories</text>
+
+  <rect x="24" y="64" width="368" height="56" rx="8" fill="${subBg}" stroke="${border}"/>
+  <text x="38" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="${secondary}">Contributions (12 months)</text>
+  <text x="38" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="600" fill="${accent}">${calendar.totalContributions}</text>
+  <text x="378" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="${muted}">${total31} in last 31d</text>
+
+  ${rows
+    .map((r, i) => {
+      const y = 142 + i * 24;
+      return `<text x="24" y="${y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="${secondary}">${escapeXml(r.label)}</text>
+  <text x="392" y="${y}" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="${primary}">${escapeXml(r.val)}</text>`;
     })
     .join('\n  ')}
 
-  <text x="24" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="${muted}">TOP LANGUAGES (PUBLIC REPOS)</text>
-  <g clip-path="url(#bar-clip-${mode})">
-    ${barSegments.join('\n    ')}
-  </g>
-  ${legendItems.join('\n  ')}
+  <!-- Vertical divider -->
+  <line x1="420" y1="24" x2="420" y2="${H - 24}" stroke="${border}" stroke-width="1"/>
+
+  <!-- Right column: ranked language list -->
+  <text x="448" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="${primary}">Top languages</text>
+  <text x="816" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="${muted}">by repo bytes</text>
+
+  ${topLangs
+    .map((l, i) => {
+      const y = 64 + i * 26;
+      const w = Math.max(4, (l.ratio / maxRatio) * barMaxW).toFixed(1);
+      const fill = i === 0 ? accent : neutralBar;
+      return `<text x="448" y="${y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="${i === 0 ? '600' : '400'}" fill="${primary}">${escapeXml(l.name)}</text>
+  <rect x="560" y="${y - 8}" width="${barMaxW}" height="6" rx="3" fill="${trackBg}"/>
+  <rect x="560" y="${y - 8}" width="${w}" height="6" rx="3" fill="${fill}"/>
+  <text x="816" y="${y}" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="${secondary}">${l.pct}%</text>`;
+    })
+    .join('\n  ')}
 </svg>
 `;
 }
 
 function buildActivitySvg(mode) {
   const isDark = mode === 'dark';
-  const bg = isDark ? '#0B1120' : '#FFFFFF';
-  const border = isDark ? '#1E293B' : '#E2E8F0';
-  const titleColor = isDark ? '#F8FAFC' : '#0F172A';
-  const muted = isDark ? '#94A3B8' : '#64748B';
-  const grid = isDark ? '#1E293B' : '#F1F5F9';
-  const line = isDark ? '#22D3EE' : '#204ED6';
-  const pointFill = isDark ? '#38BDF8' : '#204ED6';
-  const areaTop = isDark ? '#06B6D4' : '#3B82F6';
+  const bg = isDark ? '#111425' : '#FFFFFF';
+  const border = isDark ? '#242B3D' : '#E2E6F0';
+  const primary = isDark ? '#E6EDF3' : '#111425';
+  const muted = '#64748B';
+  const grid = isDark ? '#1C2236' : '#F1F5F9';
+  const line = isDark ? '#38BDF8' : '#204ED6';
 
   const W = 840;
-  const H = 240;
-  const padL = 52;
-  const padR = 28;
-  const padT = 56;
-  const padB = 38;
+  const H = 224;
+  const padL = 48;
+  const padR = 24;
+  const padT = 52;
+  const padB = 34;
   const plotW = W - padL - padR;
   const plotH = H - padT - padB;
 
@@ -240,20 +226,20 @@ function buildActivitySvg(mode) {
     .filter((p) => p.count > 0)
     .map(
       (p) =>
-        `<circle cx="${p.x}" cy="${p.y}" r="3" fill="${pointFill}" stroke="${bg}" stroke-width="1.5"><title>${escapeXml(p.date)}: ${p.count} contributions</title></circle>`,
+        `<circle cx="${p.x}" cy="${p.y}" r="2.5" fill="${line}" stroke="${bg}" stroke-width="1.5"><title>${escapeXml(p.date)}: ${p.count}</title></circle>`,
     )
     .join('\n    ');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="AshishBytes 31-day GitHub contribution activity graph">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="AshishBytes 31-day GitHub contribution activity">
   <defs>
     <linearGradient id="ag-area-${mode}" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="${areaTop}" stop-opacity="${isDark ? '0.32' : '0.22'}"/>
-      <stop offset="100%" stop-color="${areaTop}" stop-opacity="0.01"/>
+      <stop offset="0%" stop-color="${line}" stop-opacity="${isDark ? '0.18' : '0.12'}"/>
+      <stop offset="100%" stop-color="${line}" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${bg}" stroke="${border}"/>
-  <text x="24" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="${titleColor}">Contribution Activity (Last 31 Days)</text>
-  <text x="${W - 24}" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="${muted}">${total31} recent  •  ${calendar.totalContributions} yr total</text>
+  <text x="24" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="${primary}">Contribution activity (last 31 days)</text>
+  <text x="${W - 24}" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="${muted}">${total31} contributions</text>
   ${yTicks
     .map(
       (t) =>
@@ -262,13 +248,13 @@ function buildActivitySvg(mode) {
     )
     .join('\n  ')}
   <path d="${areaPath}" fill="url(#ag-area-${mode})"/>
-  <path d="${linePath}" fill="none" stroke="${line}" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="${linePath}" fill="none" stroke="${line}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   ${dots}
   ${xLabelIndices
     .map((idx) => {
       const p = pts[idx];
       const label = p.date.slice(5);
-      return `<text x="${p.x}" y="${H - 14}" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="${muted}">${escapeXml(label)}</text>`;
+      return `<text x="${p.x}" y="${H - 12}" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="${muted}">${escapeXml(label)}</text>`;
     })
     .join('\n  ')}
 </svg>
@@ -277,13 +263,12 @@ function buildActivitySvg(mode) {
 
 function buildGridSnakeSvg(mode) {
   const isDark = mode === 'dark';
-  const bg = isDark ? '#0B1120' : '#FFFFFF';
-  const border = isDark ? '#1E293B' : '#E2E8F0';
-  const emptyCell = isDark ? '#161B22' : '#EBEDF0';
+  const bg = isDark ? '#111425' : '#FFFFFF';
+  const border = isDark ? '#242B3D' : '#E2E6F0';
+  const emptyCell = isDark ? '#1A2033' : '#EBEDF0';
   const levels = isDark
-    ? ['#161B22', '#0E4429', '#006D32', '#26A641', '#39D353']
+    ? ['#1A2033', '#0E4429', '#006D32', '#26A641', '#39D353']
     : ['#EBEDF0', '#9BE9A8', '#40C463', '#30A14E', '#216E39'];
-  const snakeColor = isDark ? '#22D3EE' : '#204ED6';
 
   const weeks = calendar.weeks.slice(-52);
   const cell = 11;
@@ -308,15 +293,9 @@ function buildGridSnakeSvg(mode) {
     }
   }
 
-  const endX = padX + (weeks.length - 1) * step + 5;
-  const midY = padY + 3 * step + 5;
-
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="GitHub contribution grid">
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${bg}" stroke="${border}"/>
   ${rects.join('\n  ')}
-  <circle cy="${midY}" r="4.5" fill="${snakeColor}">
-    <animate attributeName="cx" values="${padX + 5};${endX};${padX + 5}" dur="12s" repeatCount="indefinite"/>
-  </circle>
 </svg>
 `;
 }

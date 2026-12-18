@@ -1,91 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Ashish Singh — Software Engineer | Backend Systems, Automation, Local-first Applications">
-  <defs>
-    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="50%" stop-color="#0D162B"/>
-      <stop offset="100%" stop-color="#131B3A"/>
-    </linearGradient>
-    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#204ED6"/>
-      <stop offset="50%" stop-color="#06B6D4"/>
-      <stop offset="100%" stop-color="#713AC5"/>
-    </linearGradient>
-    <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#204ED6" stop-opacity="0.32"/>
-      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#713AC5" stop-opacity="0.30"/>
-    </linearGradient>
-    <linearGradient id="wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#713AC5" stop-opacity="0.20"/>
-      <stop offset="50%" stop-color="#204ED6" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.18"/>
-    </linearGradient>
-    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
-    </pattern>
-    <clipPath id="card-clip">
-      <rect width="1200" height="280" rx="16"/>
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Ashish Singh — Software Engineer, Backend systems, automation, and local-first tools">
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="12" fill="#111425" stroke="#242B3D"/>
 
-  <g clip-path="url(#card-clip)">
-    <rect width="1200" height="280" fill="url(#bg-dark)"/>
-    <rect width="1200" height="280" fill="url(#grid-dark)"/>
+  <!-- Left: calm typographic space -->
+  <text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#38BDF8">@AshishBytes</text>
+  <text x="56" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="-0.8" fill="#E6EDF3">Ashish Singh</text>
+  <text x="56" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#94A3B8">Software Engineer</text>
+  <text x="56" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B">Backend systems, automation, and local-first tools</text>
 
-    <!-- Subtle ambient glows -->
-    <circle cx="180" cy="60" r="190" fill="#204ED6" opacity="0.14"/>
-    <circle cx="1020" cy="70" r="170" fill="#713AC5" opacity="0.14"/>
-    <circle cx="620" cy="240" r="180" fill="#06B6D4" opacity="0.10"/>
+  <!-- Right: quiet systems/device-link schematic -->
+  <g transform="translate(760, 44)">
+    <rect x="0" y="0" width="384" height="152" rx="8" fill="#161B2E" stroke="#242B3D"/>
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#64748B">local-first · peer link</text>
+    <line x1="20" y1="40" x2="364" y2="40" stroke="#242B3D" stroke-width="1"/>
 
-    <!-- Animated waves -->
-    <path fill="url(#wave-1)">
-      <animate attributeName="d" dur="10s" repeatCount="indefinite" values="
-        M0,210 C240,165 420,255 680,215 C920,178 1060,235 1200,200 L1200,280 L0,280 Z;
-        M0,225 C260,255 460,170 720,210 C950,245 1080,180 1200,215 L1200,280 L0,280 Z;
-        M0,210 C240,165 420,255 680,215 C920,178 1060,235 1200,200 L1200,280 L0,280 Z
-      "/>
-    </path>
-    <path fill="url(#wave-2)">
-      <animate attributeName="d" dur="14s" repeatCount="indefinite" values="
-        M0,235 C220,260 480,195 760,235 C980,265 1100,210 1200,230 L1200,280 L0,280 Z;
-        M0,220 C280,190 520,260 780,220 C990,190 1120,245 1200,218 L1200,280 L0,280 Z;
-        M0,235 C220,260 480,195 760,235 C980,265 1100,210 1200,230 L1200,280 L0,280 Z
-      "/>
-    </path>
+    <!-- Node 1: Android -->
+    <rect x="20" y="60" width="96" height="44" rx="6" fill="#111425" stroke="#2D364D"/>
+    <text x="68" y="80" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#E6EDF3">Android</text>
+    <text x="68" y="95" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748B">Kotlin</text>
 
-    <!-- Top accent bar -->
-    <rect x="0" y="0" width="1200" height="4" fill="url(#accent-grad)"/>
+    <!-- Link 1 -->
+    <line x1="116" y1="82" x2="144" y2="82" stroke="#38BDF8" stroke-width="1.5"/>
 
-    <!-- Subtle decorative terminal nodes on right -->
-    <g opacity="0.75">
-      <circle cx="1060" cy="76" r="4" fill="#22D3EE">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="3.2s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="1095" cy="108" r="3" fill="#3B82F6">
-        <animate attributeName="opacity" values="0.9;0.3;0.9" dur="4.1s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="1125" cy="68" r="3.5" fill="#8B5CF6">
-        <animate attributeName="opacity" values="0.4;0.95;0.4" dur="3.7s" repeatCount="indefinite"/>
-      </circle>
-      <line x1="1060" y1="76" x2="1095" y2="108" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.35"/>
-      <line x1="1095" y1="108" x2="1125" y2="68" stroke="#8B5CF6" stroke-width="1" stroke-opacity="0.35"/>
-    </g>
+    <!-- Node 2: Rust Core -->
+    <rect x="144" y="56" width="96" height="52" rx="6" fill="#111425" stroke="#38BDF8" stroke-opacity="0.55"/>
+    <text x="192" y="79" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#38BDF8">Rust Core</text>
+    <text x="192" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94A3B8">QUIC · mTLS</text>
 
-    <!-- Pill badge -->
-    <rect x="72" y="48" width="152" height="28" rx="14" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="88" cy="62" r="4" fill="#22D3EE">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <text x="100" y="66.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#93C5FD">@AshishBytes</text>
+    <!-- Link 2 -->
+    <line x1="240" y1="82" x2="268" y2="82" stroke="#38BDF8" stroke-width="1.5"/>
 
-    <!-- Main Name -->
-    <text x="72" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">Ashish Singh</text>
+    <!-- Node 3: Windows -->
+    <rect x="268" y="60" width="96" height="44" rx="6" fill="#111425" stroke="#2D364D"/>
+    <text x="316" y="80" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#E6EDF3">Windows</text>
+    <text x="316" y="95" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748B">Desktop</text>
 
-    <!-- Role & Tagline -->
-    <text x="72" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#38BDF8">Software Engineer</text>
-    <text x="72" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#CBD5E1" letter-spacing="0.4">Backend Systems  •  Automation  •  Local-first Applications</text>
-
-    <!-- Subtle outer border -->
-    <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#64748B">MeldHop · MeldCut · India (UTC+5:30)</text>
   </g>
 </svg>
