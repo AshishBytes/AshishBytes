@@ -15,8 +15,8 @@
 
   <rect x="24" y="46" width="186" height="78" rx="8" fill="#FFFFFF" stroke="#DAD9E4"/>
   <text x="38" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#595962">YEAR CONTRIBUTIONS</text>
-  <text x="38" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#B70011">410</text>
-  <text x="38" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#595962">290 in last 31d</text>
+  <text x="38" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#B70011">447</text>
+  <text x="38" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#595962">331 in last 31d</text>
   <rect x="226" y="46" width="186" height="78" rx="8" fill="#FFFFFF" stroke="#DAD9E4"/>
   <text x="240" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#595962">CURRENT STREAK</text>
   <text x="240" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#B70011">3d</text>
@@ -27,17 +27,17 @@
   <text x="442" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#595962">4 stars earned</text>
   <rect x="630" y="46" width="186" height="78" rx="8" fill="#FFFFFF" stroke="#DAD9E4"/>
   <text x="644" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#595962">COMMITS / PRS</text>
-  <text x="644" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#B70011">257</text>
+  <text x="644" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#B70011">298</text>
   <text x="644" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#595962">25 PRs this yr</text>
 
   <text x="24" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#595962">TOP LANGUAGES (PUBLIC REPOS)</text>
   <g clip-path="url(#bar-clip-light)">
-    <rect x="24.0" y="158" width="636.5" height="8" fill="#3572A5"/>
-    <rect x="660.5" y="158" width="30.7" height="8" fill="#f1e05a"/>
-    <rect x="691.2" y="158" width="29.2" height="8" fill="#e34c26"/>
-    <rect x="720.4" y="158" width="26.8" height="8" fill="#3178c6"/>
-    <rect x="747.2" y="158" width="24.7" height="8" fill="#dea584"/>
-    <rect x="772.0" y="158" width="19.2" height="8" fill="#663399"/>
+    <rect x="24.0" y="158" width="637.1" height="8" fill="#3572A5"/>
+    <rect x="661.1" y="158" width="30.6" height="8" fill="#f1e05a"/>
+    <rect x="691.7" y="158" width="29.1" height="8" fill="#e34c26"/>
+    <rect x="720.8" y="158" width="26.6" height="8" fill="#3178c6"/>
+    <rect x="747.4" y="158" width="24.7" height="8" fill="#dea584"/>
+    <rect x="772.1" y="158" width="19.1" height="8" fill="#663399"/>
   </g>
   <circle cx="29" cy="188" r="4.5" fill="#3572A5"/>
     <text x="38" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1A1B23">Python <tspan fill="#595962">80.4%</tspan></text>
