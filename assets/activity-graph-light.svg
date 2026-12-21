@@ -7,7 +7,7 @@
   </defs>
   <rect x="0.5" y="0.5" width="839" height="239" rx="12" fill="#FBF8FF" stroke="#DAD9E4"/>
   <text x="24" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1B23">Contribution Activity (Last 31 Days)</text>
-  <text x="816" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#595962">340 recent  •  456 yr total</text>
+  <text x="816" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#595962">379 recent  •  495 yr total</text>
   <line x1="52" y1="202.0" x2="812" y2="202.0" stroke="#F4F2FD" stroke-width="1"/>
   <text x="42" y="206" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#595962">0</text>
   <line x1="52" y1="165.5" x2="812" y2="165.5" stroke="#F4F2FD" stroke-width="1"/>
@@ -18,8 +18,8 @@
   <text x="42" y="96.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#595962">66</text>
   <line x1="52" y1="56.0" x2="812" y2="56.0" stroke="#F4F2FD" stroke-width="1"/>
   <text x="42" y="60" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#595962">88</text>
-  <path d="M52,202 L77.3,153.9 L102.7,89.2 L128,168.8 L153.3,178.8 L178.7,168.8 L204,175.5 L229.3,202 L254.7,202 L280,198.7 L305.3,200.3 L330.7,202 L356,202 L381.3,202 L406.7,202 L432,202 L457.3,202 L482.7,202 L508,197 L533.3,190.4 L558.7,197 L584,177.1 L609.3,202 L634.7,198.7 L660,202 L685.3,195.4 L710.7,135.6 L736,57.7 L761.3,202 L786.7,198.7 L812,190.4 L812,202 L52,202 Z" fill="url(#ag-area-light)"/>
-  <path d="M52,202 L77.3,153.9 L102.7,89.2 L128,168.8 L153.3,178.8 L178.7,168.8 L204,175.5 L229.3,202 L254.7,202 L280,198.7 L305.3,200.3 L330.7,202 L356,202 L381.3,202 L406.7,202 L432,202 L457.3,202 L482.7,202 L508,197 L533.3,190.4 L558.7,197 L584,177.1 L609.3,202 L634.7,198.7 L660,202 L685.3,195.4 L710.7,135.6 L736,57.7 L761.3,202 L786.7,198.7 L812,190.4" fill="none" stroke="#B70011" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M52,202 L77.3,153.9 L102.7,89.2 L128,168.8 L153.3,178.8 L178.7,168.8 L204,175.5 L229.3,202 L254.7,202 L280,198.7 L305.3,200.3 L330.7,202 L356,202 L381.3,202 L406.7,202 L432,202 L457.3,202 L482.7,202 L508,197 L533.3,190.4 L558.7,197 L584,177.1 L609.3,202 L634.7,198.7 L660,202 L685.3,195.4 L710.7,135.6 L736,57.7 L761.3,202 L786.7,197 L812,127.3 L812,202 L52,202 Z" fill="url(#ag-area-light)"/>
+  <path d="M52,202 L77.3,153.9 L102.7,89.2 L128,168.8 L153.3,178.8 L178.7,168.8 L204,175.5 L229.3,202 L254.7,202 L280,198.7 L305.3,200.3 L330.7,202 L356,202 L381.3,202 L406.7,202 L432,202 L457.3,202 L482.7,202 L508,197 L533.3,190.4 L558.7,197 L584,177.1 L609.3,202 L634.7,198.7 L660,202 L685.3,195.4 L710.7,135.6 L736,57.7 L761.3,202 L786.7,197 L812,127.3" fill="none" stroke="#B70011" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="77.3" cy="153.9" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-11-22: 29 contributions</title></circle>
     <circle cx="102.7" cy="89.2" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-11-23: 68 contributions</title></circle>
     <circle cx="128" cy="168.8" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-11-24: 20 contributions</title></circle>
@@ -36,8 +36,8 @@
     <circle cx="685.3" cy="195.4" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-12-16: 4 contributions</title></circle>
     <circle cx="710.7" cy="135.6" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-12-17: 40 contributions</title></circle>
     <circle cx="736" cy="57.7" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-12-18: 87 contributions</title></circle>
-    <circle cx="786.7" cy="198.7" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-12-20: 2 contributions</title></circle>
-    <circle cx="812" cy="190.4" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-12-21: 7 contributions</title></circle>
+    <circle cx="786.7" cy="197" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-12-20: 3 contributions</title></circle>
+    <circle cx="812" cy="127.3" r="3" fill="#D97707" stroke="#FBF8FF" stroke-width="1.5"><title>2026-12-21: 45 contributions</title></circle>
   <text x="52" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#595962">11-21</text>
   <text x="229.3" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#595962">11-28</text>
   <text x="432" y="226" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#595962">12-06</text>
