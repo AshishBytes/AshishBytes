@@ -87,7 +87,7 @@ I'm a software engineer focused on backend systems, automation pipelines, and lo
 
 <!-- meld:start -->
 
-- [MeldHop](https://github.com/AshishBytes/MeldHop) — Send files, links and clipboard text between your phone and PC over local Wi-Fi or a hotspot. [Stable v0.3.1 · 2026-12-18](https://github.com/AshishBytes/MeldHop/releases/tag/v0.3.1)
+- [MeldHop](https://github.com/AshishBytes/MeldHop) — Send files, links and clipboard text between your phone and PC over local Wi-Fi or a hotspot. [Stable v0.3.2 · 2026-12-29](https://github.com/AshishBytes/MeldHop/releases/tag/v0.3.2)
 - [MeldCut](https://github.com/AshishBytes/MeldCut) — Turn recordings into short videos. Trim clips, revise captions and render from a local editor or the command line. [Setup guide](https://github.com/AshishBytes/MeldCut#readme)
 
 <!-- meld:end -->
